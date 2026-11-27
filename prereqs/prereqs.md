@@ -4,6 +4,8 @@ Add
 /mvenv/
 ```
 To .gitignore to prevent the myenv folder from synching to GITHUB
+
+During class in November 2026, we discovered issues with this working. This seems to be a Python 3.15 problem. This exercise is only proven working with Python 3.12.
  
 To update before beginning, type 
 ```
